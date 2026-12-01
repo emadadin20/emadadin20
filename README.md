@@ -43,10 +43,6 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/emadadin20/emadadin20/output/snake-light.svg" width="100%">
 </picture>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emadadin20&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=0E172A&title_color=BFDBFE&text_color=94A3B8&icon_color=60A5FA&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for emadadin20">
-</p>
-
 <img src="assets/title-connect.svg" width="100%" alt="06 Connect — Let's build something remarkable.">
 
 <p align="center">

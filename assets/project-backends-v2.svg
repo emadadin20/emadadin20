@@ -29,7 +29,7 @@
     <rect width="1200" height="370" fill="url(#p-glow)"/>
     <g class="p1-in">
       <text class="p1-mono" x="56" y="62" font-size="12" letter-spacing="2.6" fill="#60A5FA">03 · DISTRIBUTED SYSTEMS · REAL-TIME · CLOUD</text>
-      <text class="p1-serif" x="54" y="126" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F0F6FF">High-Concurrency Cloud Architecture</text>
+      <text class="p1-serif" x="54" y="126" font-size="38" font-weight="300" letter-spacing="-1" fill="#F0F6FF">High-Concurrency Cloud Architecture</text>
       <text class="p1-sans" x="56" y="166" font-size="16.5" fill="#94A3B8">Scalable event-driven microservices engineered for high throughput and zero data loss.</text>
       <text class="p1-mono" x="56" y="200" font-size="12.5" fill="#BFDBFE"><tspan fill="#60A5FA">BUILT ›</tspan> Asynchronous event routing, connection pooling, horizontal worker scaling</text>
       <line class="p1-draw" x1="56" y1="226" x2="680" y2="226" stroke="#60A5FA" stroke-opacity=".3"/>
