@@ -3,11 +3,11 @@
 </a>
 
 <p align="center">
-  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/ASAAS-ai--asaas.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=safari" alt="ASAAS Platform"></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-emadadin--alynaey-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"></a>
-  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/GitHub-emadadin20-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"></a>
-  <a href="mailto:emadadin17@gmail.com"><img src="https://img.shields.io/badge/Email-emadadin17@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email emadadin17@gmail.com"></a>
-  <a href="https://wa.me/967773774428"><img src="https://img.shields.io/badge/WhatsApp-Connect-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=whatsapp" alt="WhatsApp connect"></a>
+  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/ASAAS-ai--asaas.com-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=safari" alt="ASAAS Platform"></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-emadadin--alynaey-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=linkedin" alt="LinkedIn profile"></a>
+  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/GitHub-emadadin20-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=github" alt="GitHub profile"></a>
+  <a href="mailto:emadadin17@gmail.com"><img src="https://img.shields.io/badge/Email-emadadin17@gmail.com-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=gmail" alt="Email emadadin17@gmail.com"></a>
+  <a href="https://wa.me/967773774428"><img src="https://img.shields.io/badge/WhatsApp-Connect-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=whatsapp" alt="WhatsApp connect"></a>
 </p>
 
 <img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Emad'adin.">
@@ -20,18 +20,18 @@
 
 <a href="https://ai-asaas.com"><img src="assets/project-asaas-v2.svg" width="100%" alt="ASAAS Platform Ecosystem: Next-generation business ERP suite with AI copilot and automated multi-tenant workflows."></a>
 <p align="center">
-  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/Live_Platform-ai--asaas.com-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=googlechrome" alt="ASAAS Live Platform"></a>
-  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Architecture-Enterprise_ERP-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Architecture repository"></a>
+  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/Live_Platform-ai--asaas.com-1E3A8A?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=googlechrome" alt="ASAAS Live Platform"></a>
+  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Architecture-Enterprise_ERP-1E3A8A?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=github" alt="Architecture repository"></a>
 </p>
 
 <img src="assets/project-agents-v2.svg" width="100%" alt="Autonomous Multi-Agent Systems: Multi-agent graph orchestration, real-time memory persistence, tool-calling APIs.">
 <p align="center">
-  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Repository-Agentic_AI_Core-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Agentic AI repository"></a>
+  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Repository-Agentic_AI_Core-1E3A8A?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=github" alt="Agentic AI repository"></a>
 </p>
 
 <img src="assets/project-backends-v2.svg" width="100%" alt="High-Concurrency Cloud Architecture: Scalable event-driven microservices engineered for high throughput and zero data loss.">
 <p align="center">
-  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Architecture-Distributed_Backends-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Distributed Backends repository"></a>
+  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/Architecture-Distributed_Backends-1E3A8A?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=github" alt="Distributed Backends repository"></a>
 </p>
 
 <img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — The tools I reach for.">
@@ -44,17 +44,17 @@
 </picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emadadin20&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for emadadin20">
+  <img src="https://github-readme-stats.vercel.app/api?username=emadadin20&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=0E172A&title_color=BFDBFE&text_color=94A3B8&icon_color=60A5FA&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for emadadin20">
 </p>
 
 <img src="assets/title-connect.svg" width="100%" alt="06 Connect — Let's build something remarkable.">
 
 <p align="center">
-  <a href="mailto:emadadin17@gmail.com"><img src="https://img.shields.io/badge/Email-emadadin17@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email emadadin17@gmail.com"></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-emadadin--alynaey-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=linkedin" alt="LinkedIn profile"></a>
-  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/Platform-ai--asaas.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=safari" alt="ASAAS Platform"></a>
-  <a href="https://wa.me/967773774428"><img src="https://img.shields.io/badge/WhatsApp-Connect-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=whatsapp" alt="WhatsApp connect"></a>
-  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/GitHub-emadadin20-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="GitHub profile"></a>
+  <a href="mailto:emadadin17@gmail.com"><img src="https://img.shields.io/badge/Email-emadadin17@gmail.com-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=gmail" alt="Email emadadin17@gmail.com"></a>
+  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-emadadin--alynaey-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=linkedin" alt="LinkedIn profile"></a>
+  <a href="https://ai-asaas.com"><img src="https://img.shields.io/badge/Platform-ai--asaas.com-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=safari" alt="ASAAS Platform"></a>
+  <a href="https://wa.me/967773774428"><img src="https://img.shields.io/badge/WhatsApp-Connect-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=whatsapp" alt="WhatsApp connect"></a>
+  <a href="https://github.com/emadadin20"><img src="https://img.shields.io/badge/GitHub-emadadin20-2563EB?style=for-the-badge&labelColor=0E172A&logoColor=F0F6FF&logo=github" alt="GitHub profile"></a>
 </p>
 
 <a href="https://ai-asaas.com">
